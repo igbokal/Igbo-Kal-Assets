@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "status": "ready",
+  "rendererVersion": "shared-react-1",
+  "sourceRevision": "576908e1f0d70ba26c944e5cc909eb633277ab49",
+  "renderHash": "2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6",
+  "browserVersion": "145.0.7632.6",
+  "kind": "card",
+  "layout": "current-shared-card-v1",
+  "igboYear": 5004,
+  "slug": "month-11-5004",
+  "contentHash": "48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602",
+  "fonts": [
+    {
+      "family": "Work Sans",
+      "style": "normal",
+      "weight": "100 900",
+      "sha256": "f50f61f2ba738e239442d40bf1069adb195c224b6a5a73a581fc2f3ed62a9f63"
+    },
+    {
+      "family": "Work Sans",
+      "style": "italic",
+      "weight": "100 900",
+      "sha256": "0a9f935ea490d3477fc97e40248f356c29bce11a1973939056c4316b122341ec"
+    },
+    {
+      "family": "EB Garamond",
+      "style": "normal",
+      "weight": "400 800",
+      "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027"
+    },
+    {
+      "family": "EB Garamond",
+      "style": "italic",
+      "weight": "400 800",
+      "sha256": "bba2c4499c93c9612b90b9825d32b07da52fce2fe57562a1eb6b833553f93c4e"
+    },
+    {
+      "family": "Ribeye",
+      "style": "normal",
+      "weight": "400",
+      "sha256": "c384b009dba7b9c973402427716ccf2a57dc5e44b30cfda45fc0ecc5cf238bcb"
+    }
+  ],
+  "files": [
+    {
+      "index": 1,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-01.jpg",
+      "sha256": "ae41cc4c38fa364e7cd05bbc60f165cd275d763cca359cc9ec9cc0c85f82910d",
+      "bytes": 279832,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 2,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-02.jpg",
+      "sha256": "5869f29afa40abc63dadccc1e7f542b44bacd4888d5d9553f42e3059da91056a",
+      "bytes": 293960,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 3,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-03.jpg",
+      "sha256": "4df8fc8cc6fcf978fca20036031935f01d03062aa1ddd7441d098fcea761b47f",
+      "bytes": 308762,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 4,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-04.jpg",
+      "sha256": "f4bf10383aa1ea01ae549d43dac275fad0e5f118cd34c26ada233f8885fde826",
+      "bytes": 300052,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 5,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-05.jpg",
+      "sha256": "f412a5f0c48b91dada465e734f666bf5a89ce465406b81feadb81c2ecc4ff7d6",
+      "bytes": 274356,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 6,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-06.jpg",
+      "sha256": "abb4ac68c8f50cf1f66dadbddbd2f3f4740b5d0f37f87f2fb9a43264395b76e6",
+      "bytes": 289862,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 7,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-07.jpg",
+      "sha256": "7c3c53ee62679b569894eea31bfe76da28b09a1e8078f2c785d6fd98955b5041",
+      "bytes": 312428,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 8,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-08.jpg",
+      "sha256": "0b8c45906ba0f968de5b40d7dfecf191757bb9fa9e770de8d8fcb19c22c3bfd2",
+      "bytes": 296904,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 9,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-09.jpg",
+      "sha256": "f41b17fb489f4b5157153bcd65d6b91a3c1ddce56c306d181f1ccbfe1ae7ffe1",
+      "bytes": 280482,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 10,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-10.jpg",
+      "sha256": "b270bfb09808e57f53b20eeab26ac8df493213a1cc8294c2ae038cd1f2a59b3b",
+      "bytes": 286649,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 11,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-11.jpg",
+      "sha256": "8849a73fc2972f304144b81c0e04eba2cb6b5ef3f6e9e66167fab50b3ed84d7d",
+      "bytes": 311878,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 12,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-12.jpg",
+      "sha256": "b7cf436779b1f479b5904e8bdf9bdb15ea617443f689d9ca715ac85b66951a36",
+      "bytes": 297540,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 13,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-13.jpg",
+      "sha256": "e3827cd9e37544bca17d754a54593c311a83a483d744eb6495b5fca233bcd97f",
+      "bytes": 276205,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 14,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-14.jpg",
+      "sha256": "c2d6fdd6a31c37ff375cad5db37c69fd155f683145594e155173419b9b559100",
+      "bytes": 285465,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 15,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-15.jpg",
+      "sha256": "b0bc6d0638a5dcdb5b3d13fc62f84144dba19975d2f703c625349eed5db540e9",
+      "bytes": 311282,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 16,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-16.jpg",
+      "sha256": "505d104001ac8262d6cef117dff3b800fde6d4f0ff03c9885c4ae34df5bb0e77",
+      "bytes": 295111,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 17,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-17.jpg",
+      "sha256": "b9ca361b40bcd69c1346bf585b18d6171d9b006045cd8aa8c840bb4cb8f1cd6a",
+      "bytes": 279681,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 18,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-18.jpg",
+      "sha256": "011a138279ccb16f41654fcdc21b4e78410ac1690545989cab76d3988ed2b900",
+      "bytes": 288288,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 19,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-19.jpg",
+      "sha256": "4a817eccb0a36f18ea886a4f93e21cde16256208a8b69bf36e94bee835b56718",
+      "bytes": 308951,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 20,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-20.jpg",
+      "sha256": "9506a871a7811f292d3725dbb017d72084eaf7d182145d8ff88ea41c0151ed78",
+      "bytes": 300465,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 21,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-21.jpg",
+      "sha256": "f01f1a0912dc836bc46c700eb8461cae0427cf8b743741b2e26d4dbb5d0516fa",
+      "bytes": 280426,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 22,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-22.jpg",
+      "sha256": "4b3d7c61fc08e609d25be9051a31a5d74cde8f408f52943e6db1c66031b2ae1d",
+      "bytes": 289819,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 23,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-23.jpg",
+      "sha256": "0e50473551cb6337a0fdfbcb4ebff29816adfc68ec7779b359a4b365220418ac",
+      "bytes": 307637,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 24,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-24.jpg",
+      "sha256": "9d870aaf835f706e3bbe04cc8091ded6d8270e70926c21cf4385722c0e4be6de",
+      "bytes": 297792,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 25,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-25.jpg",
+      "sha256": "0c05aa173277cd7fa03ed1d8023b6bde6bc61d631b1e4296f564941db5838699",
+      "bytes": 272436,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 26,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-26.jpg",
+      "sha256": "fe96b7fcf1ded3377b569aaa46f46422fdf0682489bf5eaad5c0c2f8aa1d04d4",
+      "bytes": 285595,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 27,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-27.jpg",
+      "sha256": "8fa16daae208ff6d4473fc08eab14f0d9c31c4a5a0915e3e0093315ef907d9d1",
+      "bytes": 303193,
+      "width": 1080,
+      "height": 1549
+    },
+    {
+      "index": 28,
+      "path": "content/28-day/month-11-5004/48adb68d65ccd26306a0f8e45545918bfa0d33a1fc337e18b67847a618d41602/cards/2d52bb2ccc3ae609cb885b2f182f4e39cbe28616683aac40cee798d8053979e6/day-28.jpg",
+      "sha256": "47caae40a20d9f5451e1130315d5cd4757092e687bf239228f129201849088da",
+      "bytes": 299380,
+      "width": 1080,
+      "height": 1549
+    }
+  ]
+}
